@@ -1,1 +1,1 @@
-This is an example one where I'm trying to understand the Git and Github working architecture.
+Hey, I got some info on Git and Github.
